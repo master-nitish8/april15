@@ -2,7 +2,7 @@ object first {
 
   def main(args:Array[String]):Unit={
 
-    print("Hello World1")
+    print("Hello World")
   }
 
 }
